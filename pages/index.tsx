@@ -59,7 +59,7 @@ const Home: NextPage = ({ images }: { images: ImageProps[] }) => {
             {/* <Logo /> */}
             <div className="relative h-40 w-40 overflow-hidden rounded-full shadow-lg flex-shrink-0">
               <Image
-                src="https://avatars.githubusercontent.com/u/0"
+                src="https://avatars.githubusercontent.com/in/3407895"
                 alt="Foto de perfil de Laura Rodríguez Afonso"
                 fill
                 sizes="160px"
