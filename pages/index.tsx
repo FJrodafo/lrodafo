@@ -74,24 +74,14 @@ const Home: NextPage = ({ images }: { images: ImageProps[] }) => {
               <br />
               Cada foto tiene una historia, y me alegra compartirla contigo.
             </p>
-            <div className="flex gap-4">
-              <a
-                className="pointer z-10 mt-6 rounded-lg border border-white bg-white px-3 py-2 text-sm font-semibold text-black transition hover:bg-white/10 hover:text-white md:mt-4"
-                href="https://www.instagram.com/lrodafo"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Instagram
-              </a>
-              <a
-                className="pointer z-10 mt-6 rounded-lg border border-white bg-white px-3 py-2 text-sm font-semibold text-black transition hover:bg-white/10 hover:text-white md:mt-4"
-                href="https://www.linkedin.com/in/lrodafo"
-                target="_blank"
-                rel="noreferrer"
-              >
-                LinkedIn
-              </a>
-            </div>
+            <a
+              className="pointer z-10 mt-6 rounded-lg border border-white bg-white px-3 py-2 text-sm font-semibold text-black transition hover:bg-white/10 hover:text-white md:mt-4"
+              href="mailto:fjrodafo@gmail.com"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Contacto
+            </a>
           </div>
           {images.map(({ id, url, blurDataUrl }) => (
             <Link
